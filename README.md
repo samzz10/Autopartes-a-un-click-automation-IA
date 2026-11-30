@@ -121,7 +121,7 @@ python src/cartera_bot.py
 ## 👨‍💻 Autor
  
 **Samuel Neira**  
-Estudiante de Ingeniería de Sistemas  
+Estudiante de Ingeniería de Sistemas y Ciencia de datos   
 Bogotá, Colombia
  
 ---
